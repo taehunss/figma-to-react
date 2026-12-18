@@ -357,12 +357,10 @@ export default function App() {
       <header className="sticky top-0 z-40 flex h-14 shrink-0 items-center justify-between gap-xs border-b border-border bg-background/95 px-3 backdrop-blur supports-[backdrop-filter]:bg-background/80 sm:gap-md sm:px-6">
         {/* 좌측: 모바일 사이드바 트리거 + 주 네비게이션 (Components · Foundation · Charts) */}
         <div className="flex min-w-0 items-center gap-2xs sm:gap-xs">
-          {activeSection !== "charts" && (
-            <SidebarTrigger
-              aria-label="컴포넌트 목록 열기"
-              className="size-8 shrink-0 md:hidden"
-            />
-          )}
+          <SidebarTrigger
+            aria-label="컴포넌트 목록 열기"
+            className="size-8 shrink-0 md:hidden"
+          />
           <nav aria-label="주 네비게이션" className="flex min-w-0 items-center gap-3xs sm:gap-2xs">
             {TOP_NAV_ITEMS.map((item) => {
               const isCurrent = activeSection === item.id;
@@ -443,14 +441,12 @@ export default function App() {
 
       {/* 본문 영역: P.V UI Kit Sidebar(데스크톱 고정 / 모바일 Sheet) + SidebarInset 메인 Playground */}
       <div className="flex min-h-0 flex-1 overflow-hidden">
-        {activeSection !== "charts" && (
-          <PlaygroundSidebar
-            active={active}
-            onSelect={selectStory}
-            foundationSectionRef={foundationSectionRef}
-            componentsSectionRef={componentsSectionRef}
-          />
-        )}
+        <PlaygroundSidebar
+          active={active}
+          onSelect={selectStory}
+          foundationSectionRef={foundationSectionRef}
+          componentsSectionRef={componentsSectionRef}
+        />
 
         <SidebarInset
           ref={mainRef}
