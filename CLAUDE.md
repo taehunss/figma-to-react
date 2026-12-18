@@ -122,6 +122,7 @@ Figma 컴포넌트의 variant 속성을 코드 prop 으로 옮길 때 반드시 
 
 - 새 컴포넌트를 만들면 `src/stories/<name>.story.tsx` 에 `Story`(컨트롤 + render + 전체 변형 갤러리)를 정의하고 `src/App.tsx` 의 `STORIES` 에 등록한다.
 - 갤러리에는 **모든 조합(엣지 포함)을 렌더**해 시각 회귀를 확인할 수 있게 한다.
+- Keep the playground component sidebar and mobile menu trigger available for every story, including Chart. Do not conditionally remove shared navigation when changing the content width or active top navigation section.
 
 ### npm 타입 배포 (d.ts) — 재발 방지
 
